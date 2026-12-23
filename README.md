@@ -28,6 +28,14 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 
 ![Black-jade night](jade-dragon-dark-theme/images/dark.png)
 
+## Crystal Champion theme
+
+`crystal-champion-theme` is an original fantasy football scene: a number 10 champion raises a crystal chalice with the team under a glowing sky. Install it the same way, with `crystal-champion-theme` in place of `christmas-theme`, and keep only one theme turned on at a time.
+
+| Light | Dark |
+| --- | --- |
+| ![Pearl dawn](crystal-champion-theme/images/light.png) | ![Indigo night](crystal-champion-theme/images/dark.png) |
+
 ## Install
 
 At the prompt of a Claude Code terminal session:

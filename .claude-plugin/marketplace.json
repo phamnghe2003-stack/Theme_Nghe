@@ -19,6 +19,10 @@
     {
       "name": "jade-dragon-dark-theme",
       "source": "./jade-dragon-dark-theme"
+    },
+    {
+      "name": "crystal-champion-theme",
+      "source": "./crystal-champion-theme"
     }
   ]
 }
