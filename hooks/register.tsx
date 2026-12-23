@@ -38,13 +38,16 @@ export const { theme, problems } = makeColors({
 
 const LOOK: ThemeSetArgs = {
   colors: theme,
-  backdrop: { scene: NAME, glass: { blur: 8, opacity: 0.6 } },
+  backdrop: { scene: NAME, glass: { blur: 0, opacity: 0.12 } },
 }
 
 const EXTRAS: ThemeSetArgs = {
   style: {
     Heading: { fontFamily: ['serif'] },
     UserMessage: { backgroundColor: '#9c2630', color: '#fff6ea', radius: 16 },
+    // Solid cards carry the words, so the scene behind can stay sharp.
+    AssistantMessage: { backgroundColor: 'surface-1', radius: 14, paddingX: 16, paddingY: 12 },
+    ToolUse: { backgroundColor: 'surface-1', radius: 8, paddingX: 10, paddingY: 4 },
   },
   // Quiet bells, silent until the person turns the theme's sound on.
   sound: {
