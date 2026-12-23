@@ -9,7 +9,7 @@ A Tết look for Claude: pink peach and yellow apricot blossom, red lanterns, a 
 ## Install
 
 ```
-/plugin install tet-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+/plugin install tet-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
 The theme turns on when a session starts. Keep only one theme plugin turned on at a time. The desktop app's Code tab shows the full look, the mobile app shows the scene, and the terminal and code editors don't draw themes.

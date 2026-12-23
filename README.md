@@ -1,4 +1,4 @@
-# christmas-theme-cua-Nghe
+# Theme_Nghe
 
 A Christmas theme for Claude: slow snow over a pine forest, a decorated tree, a warm cabin and twinkling fairy lights, with pine, berry and gold colors. It has a snowy morning for light mode and a moonlit night for dark mode.
 
@@ -33,7 +33,7 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+/plugin install christmas-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
 Answer `y` to add the marketplace, then choose a scope.
@@ -41,10 +41,10 @@ Answer `y` to add the marketplace, then choose a scope.
 From a shell:
 
 ```bash
-claude plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+claude plugin install christmas-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
-In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `phamnghe2003-stack/christmas-theme-cua-Nghe`, then **Add plugin**.
+In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `phamnghe2003-stack/Theme_Nghe`, then **Add plugin**.
 
 ## Where it shows
 

@@ -7,7 +7,7 @@ An always-dark theme for Claude: a jade dragon coils around the full moon and ch
 ## Install
 
 ```
-/plugin install jade-dragon-dark-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+/plugin install jade-dragon-dark-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
 ## Use
