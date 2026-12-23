@@ -9,7 +9,7 @@ An original theme for Claude: a jade dragon with a violet mane chases a glowing 
 ## Install
 
 ```
-/plugin install jade-dragon-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+/plugin install jade-dragon-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
 ## Use

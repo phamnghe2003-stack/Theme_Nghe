@@ -1,4 +1,4 @@
-# christmas-theme-cua-Nghe
+# Theme_Nghe
 
 A Christmas theme for Claude: slow snow over a pine forest, a decorated tree, a warm cabin and twinkling fairy lights, with pine, berry and gold colors. It has a snowy morning for light mode and a moonlit night for dark mode.
 
@@ -22,12 +22,18 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 | --- | --- |
 | ![Golden sky](jade-dragon-theme/images/light.png) | ![Starry night](jade-dragon-theme/images/dark.png) |
 
+## Jade Dragon Dark theme
+
+`jade-dragon-dark-theme` is the always-dark version: the dragon coils around the full moon in a black-jade night, whatever mode the app is set to. Install it the same way, with `jade-dragon-dark-theme` in place of `christmas-theme`, and keep only one theme turned on at a time.
+
+![Black-jade night](jade-dragon-dark-theme/images/dark.png)
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+/plugin install christmas-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
 Answer `y` to add the marketplace, then choose a scope.
@@ -35,10 +41,10 @@ Answer `y` to add the marketplace, then choose a scope.
 From a shell:
 
 ```bash
-claude plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+claude plugin install christmas-theme --marketplace phamnghe2003-stack/Theme_Nghe
 ```
 
-In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `phamnghe2003-stack/christmas-theme-cua-Nghe`, then **Add plugin**.
+In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `phamnghe2003-stack/Theme_Nghe`, then **Add plugin**.
 
 ## Where it shows
 
