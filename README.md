@@ -1,1 +1,31 @@
 # christmas-theme-cua-Nghe
+
+A Christmas theme for Claude: slow snow over a pine forest, a decorated tree, a warm cabin and twinkling fairy lights, with pine, berry and gold colors. It has a snowy morning for light mode and a moonlit night for dark mode.
+
+| Light | Dark |
+| --- | --- |
+| ![Snowy morning](images/light.png) | ![Moonlit night](images/dark.png) |
+
+## Install
+
+At the prompt of a Claude Code terminal session:
+
+```
+/plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+```
+
+Answer `y` to add the marketplace, then choose a scope.
+
+From a shell:
+
+```bash
+claude plugin install christmas-theme --marketplace phamnghe2003-stack/christmas-theme-cua-Nghe
+```
+
+In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `phamnghe2003-stack/christmas-theme-cua-Nghe`, then **Add plugin**.
+
+## Where it shows
+
+- **Desktop app:** the full look. Soft bells play once you press the speaker in the session's title bar.
+- **Mobile app:** the scene, without the message styling or sounds.
+- **Terminal and code editors:** these don't draw themes.

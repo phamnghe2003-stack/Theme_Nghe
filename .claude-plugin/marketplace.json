@@ -1,0 +1,5 @@
+{
+  "name": "christmas-theme-cua-nghe",
+  "owner": { "name": "phamnghe2003-stack" },
+  "plugins": [{ "name": "christmas-theme", "source": "./" }]
+}
