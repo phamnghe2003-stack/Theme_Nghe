@@ -12,7 +12,7 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 
 | Light | Dark |
 | --- | --- |
-| ![Tết morning](images/tet-light.png) | ![New Year's Eve](images/tet-dark.png) |
+| ![Tết morning](tet-theme/images/light.png) | ![New Year's Eve](tet-theme/images/dark.png) |
 
 ## Jade Dragon theme
 

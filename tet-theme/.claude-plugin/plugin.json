@@ -1,1 +1,6 @@
-{ "name": "tet-theme", "version": "0.1.0", "description": "A Tết look: peach and apricot blossom, red lanterns, a kumquat tree and drifting petals" }
+{
+  "name": "tet-theme",
+  "version": "1.0.0",
+  "description": "A Tết look: peach and apricot blossom, red lanterns, a kumquat tree and drifting petals",
+  "icon": "./.claude-plugin/icon.png"
+}
