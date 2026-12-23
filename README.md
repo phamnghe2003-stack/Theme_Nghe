@@ -22,6 +22,12 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 | --- | --- |
 | ![Golden sky](jade-dragon-theme/images/light.png) | ![Starry night](jade-dragon-theme/images/dark.png) |
 
+## Jade Dragon Dark theme
+
+`jade-dragon-dark-theme` is the always-dark version: the dragon coils around the full moon in a black-jade night, whatever mode the app is set to. Install it the same way, with `jade-dragon-dark-theme` in place of `christmas-theme`, and keep only one theme turned on at a time.
+
+![Black-jade night](jade-dragon-dark-theme/images/dark.png)
+
 ## Install
 
 At the prompt of a Claude Code terminal session:

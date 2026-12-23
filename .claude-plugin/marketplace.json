@@ -15,6 +15,10 @@
     {
       "name": "jade-dragon-theme",
       "source": "./jade-dragon-theme"
+    },
+    {
+      "name": "jade-dragon-dark-theme",
+      "source": "./jade-dragon-dark-theme"
     }
   ]
 }
