@@ -11,6 +11,10 @@
     {
       "name": "tet-theme",
       "source": "./tet-theme"
+    },
+    {
+      "name": "jade-dragon-theme",
+      "source": "./jade-dragon-theme"
     }
   ]
 }

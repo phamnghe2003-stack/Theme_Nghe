@@ -14,6 +14,14 @@ The same repository holds `tet-theme`: pink peach and yellow apricot blossom, re
 | --- | --- |
 | ![Tết morning](images/tet-light.png) | ![New Year's Eve](images/tet-dark.png) |
 
+## Jade Dragon theme
+
+`jade-dragon-theme` is an original scene: a jade dragon chases a glowing amber pearl over a sea of clouds. Install it the same way, with `jade-dragon-theme` in place of `christmas-theme`, and keep only one theme turned on at a time.
+
+| Light | Dark |
+| --- | --- |
+| ![Golden sky](jade-dragon-theme/images/light.png) | ![Starry night](jade-dragon-theme/images/dark.png) |
+
 ## Install
 
 At the prompt of a Claude Code terminal session:
