@@ -6,6 +6,14 @@ A Christmas theme for Claude: slow snow over a pine forest, a decorated tree, a 
 | --- | --- |
 | ![Snowy morning](images/light.png) | ![Moonlit night](images/dark.png) |
 
+## Tết theme
+
+The same repository holds `tet-theme`: pink peach and yellow apricot blossom, red lanterns, a kumquat tree, bánh chưng and drifting petals. It has a warm morning for light mode and a New Year's Eve with fireworks for dark mode. Install it the same way, with `tet-theme` in place of `christmas-theme`, and keep only one of the two turned on at a time.
+
+| Light | Dark |
+| --- | --- |
+| ![Tết morning](images/tet-light.png) | ![New Year's Eve](images/tet-dark.png) |
+
 ## Install
 
 At the prompt of a Claude Code terminal session:

@@ -1,5 +1,16 @@
 {
   "name": "christmas-theme-cua-nghe",
-  "owner": { "name": "phamnghe2003-stack" },
-  "plugins": [{ "name": "christmas-theme", "source": "./" }]
+  "owner": {
+    "name": "phamnghe2003-stack"
+  },
+  "plugins": [
+    {
+      "name": "christmas-theme",
+      "source": "./"
+    },
+    {
+      "name": "tet-theme",
+      "source": "./tet-theme"
+    }
+  ]
 }
