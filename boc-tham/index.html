@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Bốc thăm may mắn</title>
+<meta name="claude:search" content="Phần mềm bốc thăm trúng thưởng tiếng Việt: nhập danh sách người tham gia (gõ tay hoặc Excel), đặt giải, rồi quay bằng lồng cầu, vòng quay hoặc cuộn tên. Có pháo giấy, pháo hoa, mưa vàng, âm thanh và ba phông nền Tết, lô tô, Giáng sinh. Còn gọi là quay số trúng thưởng, lucky draw, raffle, spin wheel, name picker.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="stage">
+  <div id="scene" aria-hidden="true"></div>
+  <header>
+    <input id="title" aria-label="Tên chương trình" maxlength="60">
+    <div class="tools">
+      <label>Phông nền <select id="skin"><option value="tet">Tết đỏ</option><option value="loto">Hội lô tô</option><option value="noel">Giáng sinh</option></select></label>
+      <label>Hiệu ứng <select id="fxsel"><option value="all">Tất cả</option><option value="confetti">Pháo giấy</option><option value="fire">Pháo hoa</option><option value="gold">Mưa vàng</option></select></label>
+      <button id="snd" aria-pressed="true">Âm thanh: bật</button>
+      <button id="full">Toàn màn hình</button>
+    </div>
+  </header>
+  <div class="play">
+    <section class="machine" aria-label="Quay thưởng">
+      <div class="seg" id="modes" role="group" aria-label="Kiểu quay">
+        <button data-m="ball">Lồng cầu</button><button data-m="wheel">Vòng quay</button><button data-m="reel">Cuộn tên</button>
+      </div>
+      <canvas id="cv" role="img" aria-label="Máy quay thưởng"></canvas>
+      <div id="strip" aria-live="polite"></div>
+      <div class="go">
+        <label>Mỗi lượt quay <input id="batch" type="number" min="1" max="20" inputmode="numeric"> người</label>
+        <button id="spin">Quay số</button>
+        <span id="pool"></span>
+      </div>
+    </section>
+    <aside aria-label="Bảng vàng">
+      <h2>Bảng vàng</h2>
+      <div id="chips" role="group" aria-label="Chọn giải"></div>
+      <div id="board"></div>
+    </aside>
+  </div>
+  <div id="count" aria-hidden="true"></div>
+  <div id="win" hidden role="dialog" aria-labelledby="wt" tabindex="-1">
+    <div class="rays" aria-hidden="true"></div>
+    <div class="wbox"><p id="wt"></p><div id="wl"></div><button id="wok">Tiếp tục</button></div>
+  </div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+</main>
+<section id="setup">
+  <div class="cols">
+    <div>
+      <h2>Người tham gia</h2>
+      <p id="info"></p>
+      <textarea id="list" rows="13" spellcheck="false" aria-label="Danh sách người tham gia, mỗi dòng một người"></textarea>
+      <p class="hint">Mỗi dòng một người: <b>Mã | Họ tên | Phòng ban</b>. Chỉ ghi họ tên cũng được.</p>
+      <div class="row">
+        <label class="btn">Nhập Excel / CSV<input id="file" type="file" accept=".xlsx,.xls,.csv,.txt"></label>
+        <button id="clr">Xóa danh sách</button><button id="undo" hidden>Hoàn tác</button>
+      </div>
+    </div>
+    <div>
+      <h2>Giải thưởng</h2>
+      <div id="prizes"></div>
+      <div class="row"><button id="addp">Thêm giải</button></div>
+      <h2>Quy tắc quay</h2>
+      <label class="ck"><input type="checkbox" id="once"> Mỗi người chỉ trúng một lần</label>
+      <label class="ck"><input type="checkbox" id="cd"> Đếm ngược 3, 2, 1 trước khi quay</label>
+      <p class="hint">Người trúng được chọn bằng bộ sinh số ngẫu nhiên bảo mật của trình duyệt và ghi lại ngay khi bấm quay, trước khi hiệu ứng chạy. Tải lại trang giữa chừng cũng không đổi được kết quả.</p>
+      <h2>Kết quả</h2>
+      <div class="row"><button id="xls">Tải Excel</button><button id="copy">Sao chép</button><button id="reset">Xóa kết quả</button></div>
+    </div>
+  </div>
+</section>
+<div id="toast" role="status"></div>
+<dialog id="dlg"><p id="dt"></p><div class="row"><button id="dy"></button><button id="dn">Giữ lại</button></div></dialog>
+<script src="scenes.js"></script>
+<script src="app.js"></script>
+</body></html>
