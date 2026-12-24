@@ -59,7 +59,3 @@ In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add 
 - **Desktop app:** the full look. Soft bells play once you press the speaker in the session's title bar.
 - **Mobile app:** the scene, without the message styling or sounds.
 - **Terminal and code editors:** these don't draw themes.
-
-## Bốc thăm may mắn
-
-`boc-tham` is a standalone lucky-draw web app, separate from the themes. See [boc-tham/README.md](boc-tham/README.md).
