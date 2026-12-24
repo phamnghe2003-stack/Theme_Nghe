@@ -11,4 +11,4 @@ Vòng quay chỉ hiện 24 tên và lồng cầu 46 bóng mỗi lượt cho dễ
 
 Dữ liệu lưu trong trình duyệt của máy đang dùng. Font chữ tải từ Google Fonts; khi không có mạng sẽ dùng font của máy.
 
-`vendor/xlsx.full.min.js` là SheetJS 0.20.3 (Apache 2.0), lấy từ gói npm `@e965/xlsx`.
+`vendor/xlsx.core.min.js` là SheetJS 0.20.3 (Apache 2.0), lấy từ gói npm `@e965/xlsx`.

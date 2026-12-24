@@ -303,7 +303,7 @@ addEventListener('keydown',e=>{
 });
 
 /* ---------- Excel ---------- */
-let xl;const excel=()=>xl??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/xlsx.full.min.js';s.onload=()=>ok(window.XLSX);s.onerror=()=>{xl=null;no(Error('Không tải được thư viện Excel.'))};document.head.append(s)});
+let xl;const excel=()=>xl??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/xlsx.core.min.js';s.onload=()=>ok(window.XLSX);s.onerror=()=>{xl=null;no(Error('Không tải được thư viện Excel.'))};document.head.append(s)});
 const fold=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase().trim();
 const toLines=rows=>{
   rows=rows.map(r=>Array.from(r,x=>String(x??'').replace(/[|\t\n;]+/g,' ').trim())).filter(r=>r.some(Boolean));

@@ -94,3 +94,4 @@ header{background:var(--sup);margin:-16px calc(max(3vw,16px)*-1) 0;padding:10px 
 #fx{z-index:0}#win:not([hidden])~#fx{z-index:9}
 .go{background:var(--sup);border-radius:44px;padding:10px 28px 14px}
 #spin{box-shadow:0 5px 0 #0006}
+#batch{background:#ffffff26}
